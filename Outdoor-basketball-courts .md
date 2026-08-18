@@ -1,0 +1,7 @@
+There's something special about having your own [Outdoor basketball courts](https://modutile.com/product/30x30-basketball-half-court-floor-kit-outdoor-indoor/) right in the backyard: no driving to the park, no waiting for a hoop to open up. But building one that actually holds up to weather, wear, and daily play takes more than pouring concrete and adding a hoop.
+
+Modern outdoor basketball courts increasingly rely on interlocking sport tiles instead of painted concrete alone. These tile systems snap directly over an existing slab, creating a durable, UV-stable playing surface that resists fading, cracking, and mold growth over time. A textured top layer also improves traction, giving players better grip during quick cuts and jump shots compared to a bare concrete surface.
+
+One major advantage of tile-based outdoor basketball courts is drainage. Perforated designs let rainwater pass through to the base below instead of pooling on the surface, which means less slipping and a court that's playable again shortly after a storm. The modular nature of these systems also makes it possible to fully customize court size, color scheme, and layout to match any backyard footprint.
+
+Because installation typically requires no glue, sealants, or professional crews, most outdoor basketball courts using interlocking tiles can be completed in a single weekend. For families wanting a long-lasting, low-maintenance court, this approach offers durability and design flexibility that traditional paint-on-concrete setups can't match.
